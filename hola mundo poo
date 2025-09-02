@@ -1,0 +1,12 @@
+class Saludo:
+    def __init__(self, mensaje):
+        self.mensaje = mensaje
+
+    def mostrar_mensaje(self):
+        print(self.mensaje)
+
+# Crear un objeto de la clase Saludo
+saludo = Saludo("Hola Mundo")
+
+# Llamar al método para mostrar el mensaje
+saludo.mostrar_mensaje()
